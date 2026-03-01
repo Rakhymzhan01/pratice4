@@ -1,0 +1,30 @@
+# Environment variables
+.env
+*.env
+
+# Docker files (optional - but you want to keep Dockerfile and docker-compose.yml)
+# .env is the only critical one to exclude
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Go files
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Application specific
+myapp
+temp_app
